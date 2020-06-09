@@ -1,3 +1,1 @@
-Baldwin Can't Fucking Function As A Company: The Movie
-
-World War 2 ends and baldwin man has a fucking stroke. "WE GOTTA GET THE FUCKEN INLINE 8 OUT THE DOOR! MOVE IT GAMERS!" The DRS series is born. Prematurely. The first DRS, Columbus and Greenville #601, is literally a regauged export unit. Eventually, Baldwin figured out how to function as a diesel builder (barely) and managed to decently sell their giant inline powered diesels. Then, the AS series is introduced. "The DRS, but EASIER TO PRONOUNCE!" is marketed as an anything locomotive. (It's a drag engine in disguise.) It actually sells moderately well, surprisingly, but Westinghouse shits the bed and leaves Baldwin to starve on GE electricals until they finally wither away and die in 1956. C'est la vie.
+expect the phase diagrams to go here in a bit

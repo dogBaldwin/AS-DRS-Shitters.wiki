@@ -1,0 +1,1 @@
+![](https://ogrforum.ogaugerr.com/fileSendAction/fcType/0/fcOid/28319802749003466/filePointer/28319802749003497/fodoid/28319802749003490/imageType/LARGE/inlineImage/true/SAL4506.JPG)

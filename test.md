@@ -1,1 +1,2 @@
 ![](https://ogrforum.ogaugerr.com/fileSendAction/fcType/0/fcOid/28319802749003466/filePointer/28319802749003497/fodoid/28319802749003490/imageType/LARGE/inlineImage/true/SAL4506.JPG)
+_Seaboard Air Line, unhappy with the Centipedes performance at speed, rebuilt them with 8-608A motors and XM-781 controllers to allow for MU with standard electric throttle locomotives, reassigning them to the mediocre track of Alabama._
